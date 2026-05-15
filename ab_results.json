@@ -1,0 +1,466 @@
+{
+  "config": {
+    "n_runs_per_pr": 10,
+    "success_threshold": 0.65,
+    "pr1_url": "https://github.com/VinUni-AI20k/PR-Demo/pull/1",
+    "pr2_url": "https://github.com/VinUni-AI20k/PR-Demo/pull/2"
+  },
+  "summary": {
+    "full_auto": {
+      "n": 20,
+      "task_success_rate": 0.5,
+      "avg_confidence": 0.6040000000000001,
+      "std_confidence": 0.06999248079916194,
+      "intervention_rate": 0.0,
+      "trust_score": 0.0
+    },
+    "hitl": {
+      "n": 20,
+      "task_success_rate": 0.7,
+      "avg_confidence": 0.599,
+      "std_confidence": 0.15616792581266994,
+      "intervention_rate": 1.0,
+      "trust_score": 1.0
+    }
+  },
+  "per_pr": {
+    "PR#1": {
+      "full_auto": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "avg_confidence": 0.668,
+        "std_confidence": 0.015491933384829681,
+        "intervention_rate": 0.0,
+        "trust_score": 0.0
+      },
+      "hitl": {
+        "n": 10,
+        "task_success_rate": 1.0,
+        "avg_confidence": 0.668,
+        "std_confidence": 0.015491933384829681,
+        "intervention_rate": 1.0,
+        "trust_score": 1.0
+      }
+    },
+    "PR#2": {
+      "full_auto": {
+        "n": 10,
+        "task_success_rate": 0.0,
+        "avg_confidence": 0.54,
+        "std_confidence": 0.031622776601683805,
+        "intervention_rate": 0.0,
+        "trust_score": 0.0
+      },
+      "hitl": {
+        "n": 10,
+        "task_success_rate": 0.4,
+        "avg_confidence": 0.53,
+        "std_confidence": 0.2016597794967223,
+        "intervention_rate": 1.0,
+        "trust_score": 1.0
+      }
+    }
+  },
+  "raw": [
+    {
+      "run_id": 1,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 1,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 1,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 1,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.75,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 2,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 2,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 2,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.45,
+      "final_confidence": 0.45,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 2,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.45,
+      "final_confidence": 0.55,
+      "human_intervened": true,
+      "success": false
+    },
+    {
+      "run_id": 3,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 3,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 3,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 3,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.4,
+      "human_intervened": true,
+      "success": false
+    },
+    {
+      "run_id": 4,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 4,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 4,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 4,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.4,
+      "human_intervened": true,
+      "success": false
+    },
+    {
+      "run_id": 5,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 5,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 5,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 5,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.75,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 6,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 6,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 6,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 6,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.3,
+      "human_intervened": true,
+      "success": false
+    },
+    {
+      "run_id": 7,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 7,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 7,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 7,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.75,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 8,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 8,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 8,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 8,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.75,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 9,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 9,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.65,
+      "final_confidence": 0.65,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 9,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 9,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.3,
+      "human_intervened": true,
+      "success": false
+    },
+    {
+      "run_id": 10,
+      "pr": "PR#1",
+      "mode": "full_auto",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": false,
+      "success": true
+    },
+    {
+      "run_id": 10,
+      "pr": "PR#1",
+      "mode": "hitl",
+      "route": "human_approval",
+      "initial_confidence": 0.68,
+      "final_confidence": 0.68,
+      "human_intervened": true,
+      "success": true
+    },
+    {
+      "run_id": 10,
+      "pr": "PR#2",
+      "mode": "full_auto",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.55,
+      "human_intervened": false,
+      "success": false
+    },
+    {
+      "run_id": 10,
+      "pr": "PR#2",
+      "mode": "hitl",
+      "route": "escalate",
+      "initial_confidence": 0.55,
+      "final_confidence": 0.35,
+      "human_intervened": true,
+      "success": false
+    }
+  ]
+}
